@@ -1,0 +1,16 @@
+review,translated_review,sentiment,review_summary
+"""El color es un poco diferente al de la foto, pero aún así me gusta.""","The color is a bit different from the photo, but I still like it.",mixed,Color differs from photo
+"""El diseño es muy bonito, pero la talla es pequeña.""","The design is very nice, but the size is small.",mixed,Nice but small design
+"""La calidad es excelente, pero el ajuste es un poco grande.""","The quality is excellent, but the fit is a bit large.",mixed,Good quality poor fit
+"""Muy suave y acogedor, pero la cremallera se atasca a veces.""","Very soft and cozy, but the zipper gets stuck sometimes.",mixed,Cozy but faulty zipper
+"""Me gusta mucho, pero el color no era lo que esperaba.""","I like it a lot, but the color wasn't what I expected.",mixed,Not expected color
+"""색상이 다소 어둡지만 편안해요.""","The color is a bit dark, but it's comfortable.",mixed,Dark but comfortable
+"""El ajuste es bueno, pero el color es diferente al de la foto.""","The fit is good, but the color is different from the one in the photo.",mixed,Color does not match
+"""Es un poco caro, pero vale la pena por la calidad.""","It's a bit expensive, but it's worth it for the quality.",mixed,Worth the high cost
+"""Buena calidad y diseño, pero caro.""","Good quality and design, but expensive.",mixed,Expensive good quality
+"""좋은 품질의 재킷이지만 색상이 다소 어두워요.""","It's a good quality jacket, but the color is a bit darker.",mixed,Good quality dark jacket
+"""Me gusta mucho, pero sería perfecto con capucha.""","I like it a lot, but it would be perfect with a hood.",mixed,Needs a hood
+"""El diseño es genial, pero sería mejor si tuviera más bolsillos.""","The design is great, but it would be better if it had more pockets.",mixed,Needs more pockets
+"""크기가 다소 크지만 품질은 좋아요.""","It's a bit big, but the quality is good.",mixed,Good quality despite size
+"""La cremallera es un poco incómoda, pero en general es bueno.""","The zipper is a bit uncomfortable, but overall it's good.",mixed,Zipper is somewhat uncomfortable
+"""Buena calidad, pero la cremallera es un poco frágil.""","Good quality, but the zipper is a bit fragile.",mixed,Good but fragile zipper

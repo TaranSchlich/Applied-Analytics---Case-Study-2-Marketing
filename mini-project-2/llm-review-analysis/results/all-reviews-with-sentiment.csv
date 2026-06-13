@@ -1,0 +1,48 @@
+review,translated_review,sentiment
+"""El color es un poco diferente al de la foto, pero aún así me gusta.""","The color is a bit different from the photo, but I still like it.",mixed
+"""El diseño es muy bonito, pero la talla es pequeña.""","The design is very nice, but the size is small.",mixed
+"""La calidad es excelente, pero el ajuste es un poco grande.""","The quality is excellent, but the fit is a bit large.",mixed
+"""Me encanta el color y el diseño, muy moderno.""","I love the color and design, very modern.",positive
+"""품질이 좋아서 만족합니다.""",I'm satisfied because the quality is good.,positive
+"""가볍고 따뜻해서 겨울에 입기 좋아요.""","It's light and warm, so it's great to wear in the winter.",positive
+"""Muy suave y acogedor, pero la cremallera se atasca a veces.""","Very soft and cozy, but the zipper gets stuck sometimes.",mixed
+"""Me gusta mucho, pero el color no era lo que esperaba.""","I like it a lot, but the color wasn't what I expected.",mixed
+"""좋은 품질의 재킷이에요.""",It's a good quality jacket.,positive
+"""핏이 잘 맞고 따뜻해서 만족합니다.""","The fit is good and it's warm, so I'm satisfied.",positive
+"""따뜻하고 편안해서 겨울에 자주 입어요.""","It's warm and comfortable, so I wear it often in the winter.",positive
+"""Muy buena compra, el material es resistente y duradero.""","Very good purchase, the material is resistant and durable.",positive
+"""가격 대비 품질이 아주 좋아요.""",The quality is very good for the price.,positive
+"""색상이 다소 어둡지만 편안해요.""","The color is a bit dark, but it's comfortable.",mixed
+"""Muy duradero, parece que durará mucho tiempo.""","Very durable, it seems like it will last a long time.",positive
+"""El ajuste es bueno, pero el color es diferente al de la foto.""","The fit is good, but the color is different from the one in the photo.",mixed
+"""Es perfecto para días fríos, muy acogedor.""","It's perfect for cold days, very cozy.",positive
+"""내구성이 뛰어나고 디자인도 멋져요!""",Durable and the design is also cool!,positive
+"""디자인이 멋지고 착용감이 좋아요.""",The design is great and it's comfortable to wear.,positive
+"""Muy cómodo y ligero, perfecto para el uso diario.""","Very comfortable and lightweight, perfect for daily use.",positive
+"""색상이 예쁘고 편안해요.""",The color is pretty and comfortable.,positive
+"""편안하고 따뜻해서 겨울에 좋아요.""","It's comfortable and warm, so it's good for winter.",positive
+"""El material es de alta calidad, muy satisfecho.""","The material is of high quality, very satisfied.",positive
+"""정말 따뜻하고 편안해요.""",It's really warm and cozy.,positive
+"""가성비가 좋아서 추천해요.""","The cost-effectiveness is good, so I recommend it.",positive
+"""El ajuste es perfecto, muy contento con la compra.""","The fit is perfect, very happy with the purchase.",positive
+"""Es un poco caro, pero vale la pena por la calidad.""","It's a bit expensive, but it's worth it for the quality.",mixed
+"""Buena calidad y diseño, pero caro.""","Good quality and design, but expensive.",mixed
+"""겨울에 입기 딱 좋아요.""",It's just right for wearing in the winter.,positive
+"""좋은 품질의 재킷이지만 색상이 다소 어두워요.""","It's a good quality jacket, but the color is a bit darker.",mixed
+"""Me gusta mucho, pero sería perfecto con capucha.""","I like it a lot, but it would be perfect with a hood.",mixed
+"""Perfecto para días fríos, lo uso todo el tiempo.""","Perfect for cold days, I use it all the time.",positive
+"""El precio es razonable para la calidad que ofrece.""",The price is reasonable for the quality it offers.,positive
+"""정말 편안하고 따뜻해요.""",It's really comfortable and warm.,positive
+"""디자인이 너무 예쁘고 편안해요.""",The design is very pretty and comfortable.,positive
+"""Me encanta este suéter, es muy cálido y cómodo.""","I love this sweater, it's very warm and comfortable.",positive
+"""El diseño es genial, pero sería mejor si tuviera más bolsillos.""","The design is great, but it would be better if it had more pockets.",mixed
+"""가성비가 좋아서 추천합니다.""",I recommend it because it's cost-effective.,positive
+"""디자인도 좋고 착용감도 뛰어나요.""",The design is good and the wearability is excellent.,positive
+"""El tejido es muy suave, ideal para el invierno.""","The fabric is very soft, ideal for winter.",positive
+"""Muy ligero y cómodo, lo recomiendo.""","Very light and comfortable, I recommend it.",positive
+"""크기가 다소 크지만 품질은 좋아요.""","It's a bit big, but the quality is good.",mixed
+"""가볍고 따뜻해서 자주 입게 돼요.""","It's light and warm, so I wear it often.",positive
+"""La cremallera es un poco incómoda, pero en general es bueno.""","The zipper is a bit uncomfortable, but overall it's good.",mixed
+"""색상이 예뻐서 맘에 들어요.""",I like it because the color is pretty.,positive
+"""핏이 너무 좋아요.""",The fit is really good.,positive
+"""Buena calidad, pero la cremallera es un poco frágil.""","Good quality, but the zipper is a bit fragile.",mixed
